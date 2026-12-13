@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="vv-title vv-desc">
+  <title id="vv-title">VoiceVerse Diary application illustration</title>
+  <desc id="vv-desc">An AI voice journaling interface showing theme cards, audio waveform recorder, and transcribed diary entries.</desc>
+  <defs>
+    <linearGradient id="vv-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#101827"/>
+      <stop offset="100%" stop-color="#1b2642"/>
+    </linearGradient>
+    <linearGradient id="vv-accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#8b5cf6"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <filter id="vv-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="12" stdDeviation="16" flood-color="#050b16" flood-opacity="0.45"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="700" fill="url(#vv-bg)"/>
+  <circle cx="1040" cy="120" r="190" fill="#8b5cf6" opacity="0.14"/>
+  <circle cx="160" cy="590" r="160" fill="#38bdf8" opacity="0.12"/>
+  <rect x="92" y="64" width="1016" height="572" rx="24" fill="#172338" stroke="#2B3B52" stroke-width="2" filter="url(#vv-shadow)"/>
+  <!-- Sidebar -->
+  <rect x="92" y="64" width="248" height="572" rx="24" fill="#111b2e"/>
+  <rect x="292" y="64" width="48" height="572" fill="#111b2e"/>
+  <circle cx="144" cy="116" r="18" fill="url(#vv-accent)"/>
+  <path d="M144 108v16M139 113v6M149 113v6" stroke="#fff" stroke-width="2.5" stroke-linecap="round"/>
+  <text x="174" y="122" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="20" font-weight="700">VoiceVerse</text>
+  <text x="128" y="176" fill="#94a3b8" font-family="Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.6">THEMES</text>
+  <circle cx="142" cy="204" r="10" fill="#ddd6fe"/>
+  <text x="164" y="209" fill="#e2e8f0" font-family="Arial,sans-serif" font-size="14">Lavender Calm</text>
+  <circle cx="142" cy="242" r="10" fill="#a7f3d0"/>
+  <text x="164" y="247" fill="#94a3b8" font-family="Arial,sans-serif" font-size="14">Mint Focus</text>
+  <circle cx="142" cy="280" r="10" fill="#fed7aa"/>
+  <text x="164" y="285" fill="#94a3b8" font-family="Arial,sans-serif" font-size="14">Peach Glow</text>
+  <!-- Voice Recorder Pill -->
+  <rect x="124" y="340" width="184" height="104" rx="16" fill="#1e2d48" stroke="#3b82f6" stroke-opacity="0.35"/>
+  <text x="142" y="368" fill="#60a5fa" font-family="Arial,sans-serif" font-size="12" font-weight="700">VOICE CAPTURE</text>
+  <g fill="url(#vv-accent)">
+    <rect x="144" y="392" width="6" height="24" rx="3"/>
+    <rect x="158" y="382" width="6" height="44" rx="3"/>
+    <rect x="172" y="388" width="6" height="32" rx="3"/>
+    <rect x="186" y="378" width="6" height="52" rx="3"/>
+    <rect x="200" y="386" width="6" height="36" rx="3"/>
+    <rect x="214" y="394" width="6" height="20" rx="3"/>
+    <rect x="228" y="383" width="6" height="42" rx="3"/>
+    <rect x="242" y="390" width="6" height="28" rx="3"/>
+    <rect x="256" y="384" width="6" height="40" rx="3"/>
+    <rect x="270" y="395" width="6" height="18" rx="3"/>
+  </g>
+  <!-- Header -->
+  <text x="380" y="122" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="25" font-weight="700">AI Speech-to-Text Entries</text>
+  <text x="380" y="149" fill="#94a3b8" font-family="Arial,sans-serif" font-size="14">Next.js App Router · Google Genkit Transcription &amp; Mood Tags</text>
+  <rect x="938" y="98" width="136" height="38" rx="10" fill="#2474C7"/>
+  <text x="965" y="122" fill="#fff" font-family="Arial,sans-serif" font-size="13" font-weight="700">+ New Note</text>
+  <!-- 3 Entry Cards -->
+  <rect x="380" y="186" width="330" height="196" rx="16" fill="#1e2d48" stroke="#2B3B52"/>
+  <rect x="402" y="210" width="84" height="24" rx="12" fill="#8b5cf6" fill-opacity="0.22"/>
+  <text x="416" y="226" fill="#c4b5fd" font-family="Arial,sans-serif" font-size="11" font-weight="700">REFLECTION</text>
+  <text x="402" y="264" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="17" font-weight="700">Morning Architecture Notes</text>
+  <text x="402" y="294" fill="#A8B4C5" font-family="Arial,sans-serif" font-size="13">Voice recording transcribed cleanly into</text>
+  <text x="402" y="314" fill="#A8B4C5" font-family="Arial,sans-serif" font-size="13">structured daily milestones &amp; summaries.</text>
+  <text x="402" y="356" fill="#60a5fa" font-family="monospace" font-size="12">Audio · 01:42 · Auto-tagged</text>
+
+  <rect x="736" y="186" width="338" height="196" rx="16" fill="#1e2d48" stroke="#2B3B52"/>
+  <rect x="758" y="210" width="76" height="24" rx="12" fill="#10b981" fill-opacity="0.2"/>
+  <text x="772" y="226" fill="#6ee7b7" font-family="Arial,sans-serif" font-size="11" font-weight="700">IDEATION</text>
+  <text x="758" y="264" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="17" font-weight="700">Sprint Retrospective Log</text>
+  <text x="758" y="294" fill="#A8B4C5" font-family="Arial,sans-serif" font-size="13">Key takeaways captured hands-free with</text>
+  <text x="758" y="314" fill="#A8B4C5" font-family="Arial,sans-serif" font-size="13">instant Genkit emoji &amp; topic matching.</text>
+  <text x="758" y="356" fill="#6ee7b7" font-family="monospace" font-size="12">Audio · 02:15 · Archived Ready</text>
+
+  <!-- Bottom Active Editor Card -->
+  <rect x="380" y="406" width="694" height="194" rx="16" fill="#131e31" stroke="#3b82f6" stroke-opacity="0.45"/>
+  <text x="406" y="442" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="16" font-weight="700">Live Transcript Stream</text>
+  <rect x="920" y="421" width="130" height="28" rx="8" fill="#2474C7" fill-opacity="0.22"/>
+  <text x="942" y="439" fill="#60a5fa" font-family="Arial,sans-serif" font-size="12" font-weight="700">Genkit Active</text>
+  <rect x="406" y="466" width="642" height="14" rx="7" fill="#24344f"/>
+  <rect x="406" y="494" width="520" height="14" rx="7" fill="#24344f"/>
+  <rect x="406" y="522" width="585" height="14" rx="7" fill="#24344f"/>
+  <rect x="406" y="556" width="142" height="24" rx="12" fill="#F59E0B" fill-opacity="0.2"/>
+  <text x="424" y="572" fill="#F59E0B" font-family="Arial,sans-serif" font-size="12" font-weight="700">Grid / List Views</text>
+</svg>

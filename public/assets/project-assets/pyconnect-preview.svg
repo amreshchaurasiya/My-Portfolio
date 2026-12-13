@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="pyc-title pyc-desc">
+  <title id="pyc-title">PYCONNECT Python repository illustration</title>
+  <desc id="pyc-desc">A Python networking and connectivity diagram paired with a clean terminal window for PYCONNECT.</desc>
+  <defs>
+    <linearGradient id="pyc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#172642"/>
+    </linearGradient>
+    <filter id="pyc-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#020617" flood-opacity="0.48"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="700" fill="url(#pyc-bg)"/>
+  <circle cx="960" cy="180" r="220" fill="#2474C7" opacity="0.14"/>
+  <circle cx="240" cy="540" r="180" fill="#F59E0B" opacity="0.1"/>
+  <rect x="92" y="64" width="1016" height="572" rx="24" fill="#101827" stroke="#2B3B52" stroke-width="2" filter="url(#pyc-shadow)"/>
+
+  <!-- Top Header -->
+  <rect x="92" y="64" width="1016" height="58" rx="24" fill="#172338"/>
+  <rect x="92" y="102" width="1016" height="20" fill="#172338"/>
+  <text x="136" y="100" fill="#F8FAFC" font-family="monospace" font-size="20" font-weight="700">PYCONNECT</text>
+  <rect x="936" y="78" width="136" height="30" rx="15" fill="#2474C7" fill-opacity="0.22"/>
+  <text x="965" y="98" fill="#60a5fa" font-family="monospace" font-size="12" font-weight="700">PYTHON SUITE</text>
+
+  <!-- Left Node Connectivity Graph -->
+  <g stroke="#2474C7" stroke-width="2.5" stroke-opacity="0.7">
+    <line x1="250" y1="260" x2="430" y2="350"/>
+    <line x1="250" y1="450" x2="430" y2="350"/>
+    <line x1="430" y1="350" x2="575" y2="260"/>
+    <line x1="430" y1="350" x2="575" y2="450"/>
+  </g>
+  <circle cx="250" cy="260" r="38" fill="#172338" stroke="#60a5fa" stroke-width="2.5"/>
+  <text x="250" y="265" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="700">CLIENT</text>
+  <circle cx="250" cy="450" r="38" fill="#172338" stroke="#F59E0B" stroke-width="2.5"/>
+  <text x="250" y="455" text-anchor="middle" fill="#F59E0B" font-family="monospace" font-size="13" font-weight="700">SOCKET</text>
+  <circle cx="430" cy="350" r="52" fill="#2474C7"/>
+  <text x="430" y="346" text-anchor="middle" fill="#ffffff" font-family="monospace" font-size="14" font-weight="700">PYCORE</text>
+  <text x="430" y="366" text-anchor="middle" fill="#dbeafe" font-family="monospace" font-size="11">BRIDGE</text>
+  <circle cx="575" cy="260" r="38" fill="#172338" stroke="#34d399" stroke-width="2.5"/>
+  <text x="575" y="265" text-anchor="middle" fill="#6ee7b7" font-family="monospace" font-size="13" font-weight="700">API</text>
+  <circle cx="575" cy="450" r="38" fill="#172338" stroke="#60a5fa" stroke-width="2.5"/>
+  <text x="575" y="455" text-anchor="middle" fill="#e2e8f0" font-family="monospace" font-size="13" font-weight="700">DATA</text>
+
+  <!-- Right Code Terminal -->
+  <rect x="658" y="160" width="406" height="428" rx="16" fill="#0b1220" stroke="#2B3B52"/>
+  <text x="688" y="202" fill="#F59E0B" font-family="monospace" font-size="13" font-weight="700">$ python pyconnect.py</text>
+  <text x="688" y="246" fill="#60a5fa" font-family="monospace" font-size="14">import socket, json</text>
+  <text x="688" y="282" fill="#cbd5e1" font-family="monospace" font-size="14">class PyConnectBridge:</text>
+  <text x="688" y="318" fill="#94a3b8" font-family="monospace" font-size="13">  def connect(self, host, port):</text>
+  <text x="688" y="352" fill="#6ee7b7" font-family="monospace" font-size="13">    status = "CONNECTED"</text>
+  <text x="688" y="386" fill="#94a3b8" font-family="monospace" font-size="13">    return {"ok": True}</text>
+  <rect x="688" y="438" width="346" height="114" rx="12" fill="#172338" stroke="#2B3B52"/>
+  <text x="710" y="474" fill="#34d399" font-family="monospace" font-size="13">[OK] Python Runtime Ready</text>
+  <text x="710" y="504" fill="#cbd5e1" font-family="monospace" font-size="13">Discovered Repository: PYCONNECT</text>
+  <text x="710" y="534" fill="#94a3b8" font-family="monospace" font-size="12">Module · Python / Automation</text>
+</svg>

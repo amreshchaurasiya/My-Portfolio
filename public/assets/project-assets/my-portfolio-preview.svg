@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="mp-title mp-desc">
+  <title id="mp-title">Personal Developer Portfolio flagship website illustration</title>
+  <desc id="mp-desc">A clean software developer portfolio layout showcasing hero introduction, skills grid, and GitHub Pages deployment.</desc>
+  <defs>
+    <linearGradient id="mp-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1322"/>
+      <stop offset="100%" stop-color="#17243d"/>
+    </linearGradient>
+    <filter id="mp-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#020617" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="700" fill="url(#mp-bg)"/>
+  <rect x="92" y="60" width="1016" height="580" rx="22" fill="#101827" stroke="#2B3B52" stroke-width="2" filter="url(#mp-shadow)"/>
+  <!-- Browser Chrome -->
+  <rect x="92" y="60" width="1016" height="48" rx="22" fill="#172338"/>
+  <rect x="92" y="90" width="1016" height="18" fill="#172338"/>
+  <circle cx="128" cy="84" r="6" fill="#ef4444" opacity="0.85"/>
+  <circle cx="150" cy="84" r="6" fill="#f59e0b" opacity="0.85"/>
+  <circle cx="172" cy="84" r="6" fill="#10b981" opacity="0.85"/>
+  <rect x="340" y="72" width="520" height="24" rx="12" fill="#101827"/>
+  <text x="600" y="88" text-anchor="middle" fill="#94a3b8" font-family="monospace" font-size="11">amreshchaurasiyatechedu.github.io/my-portfolio</text>
+
+  <!-- Mock Hero Split -->
+  <text x="150" y="182" fill="#60a5fa" font-family="Arial,sans-serif" font-size="14" font-weight="700">HELLO, I'M AMRESH CHAURASIYA</text>
+  <text x="150" y="234" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="38" font-weight="700">Full-Stack Developer</text>
+  <text x="150" y="274" fill="#A8B4C5" font-family="Arial,sans-serif" font-size="16">B.Sc. IT Portfolio · Projects, Skills, Certifications &amp; Resume</text>
+  <rect x="150" y="304" width="160" height="42" rx="10" fill="#2474C7"/>
+  <text x="184" y="330" fill="#ffffff" font-family="Arial,sans-serif" font-size="14" font-weight="700">View Projects</text>
+  <rect x="328" y="304" width="160" height="42" rx="10" fill="#F59E0B"/>
+  <text x="364" y="330" fill="#0f172a" font-family="Arial,sans-serif" font-size="14" font-weight="700">Resume PDF</text>
+
+  <!-- Portrait Emblem Right -->
+  <circle cx="918" cy="246" r="102" fill="#172338" stroke="#2474C7" stroke-width="5"/>
+  <circle cx="918" cy="222" r="32" fill="#60a5fa" opacity="0.85"/>
+  <path d="M858 308c14-36 106-36 120 0" fill="#2474C7" opacity="0.85"/>
+
+  <!-- Bottom Cards Row -->
+  <g transform="translate(150, 412)">
+    <rect width="276" height="176" rx="14" fill="#172338" stroke="#2B3B52"/>
+    <text x="22" y="42" fill="#60a5fa" font-family="monospace" font-size="12" font-weight="700">01 · SKILLS</text>
+    <text x="22" y="76" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="18" font-weight="700">MERN &amp; Python Stack</text>
+    <text x="22" y="110" fill="#94a3b8" font-family="Arial,sans-serif" font-size="13">React · TypeScript · Node.js</text>
+    <text x="22" y="134" fill="#94a3b8" font-family="Arial,sans-serif" font-size="13">Django · MongoDB · SQL</text>
+  </g>
+  <g transform="translate(462, 412)">
+    <rect width="276" height="176" rx="14" fill="#172338" stroke="#2B3B52"/>
+    <text x="22" y="42" fill="#F59E0B" font-family="monospace" font-size="12" font-weight="700">02 · CREDENTIALS</text>
+    <text x="22" y="76" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="18" font-weight="700">Verified Certifications</text>
+    <text x="22" y="110" fill="#94a3b8" font-family="Arial,sans-serif" font-size="13">Deloitte · TCS · Hunarho</text>
+    <text x="22" y="134" fill="#94a3b8" font-family="Arial,sans-serif" font-size="13">Mumbai University Track</text>
+  </g>
+  <g transform="translate(774, 412)">
+    <rect width="276" height="176" rx="14" fill="#172338" stroke="#2B3B52"/>
+    <text x="22" y="42" fill="#34d399" font-family="monospace" font-size="12" font-weight="700">03 · LIVE DEPLOYMENT</text>
+    <text x="22" y="76" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="18" font-weight="700">GitHub Pages Live</text>
+    <text x="22" y="110" fill="#94a3b8" font-family="Arial,sans-serif" font-size="13">Dark / Light Theme</text>
+    <text x="22" y="134" fill="#94a3b8" font-family="Arial,sans-serif" font-size="13">OpenGraph Metadata</text>
+  </g>
+</svg>

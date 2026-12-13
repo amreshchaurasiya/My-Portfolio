@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" role="img" aria-labelledby="calc-title calc-desc">
+  <title id="calc-title">Modern Scientific Calculator PWA illustration</title>
+  <desc id="calc-desc">A dark-mode scientific calculator web app displaying trigonometric expressions, memory keys, and calculation history.</desc>
+  <defs>
+    <linearGradient id="calc-bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#17253e"/>
+    </linearGradient>
+    <filter id="calc-shadow" x="-10%" y="-10%" width="120%" height="130%">
+      <feDropShadow dx="0" dy="14" stdDeviation="16" flood-color="#020617" flood-opacity="0.5"/>
+    </filter>
+  </defs>
+  <rect width="1200" height="700" fill="url(#calc-bg)"/>
+  <circle cx="960" cy="140" r="200" fill="#2474C7" opacity="0.14"/>
+  <rect x="118" y="64" width="964" height="572" rx="26" fill="#172338" stroke="#2B3B52" stroke-width="2" filter="url(#calc-shadow)"/>
+
+  <!-- Left Calculator Panel -->
+  <rect x="154" y="96" width="530" height="508" rx="18" fill="#101827" stroke="#2B3B52"/>
+  <rect x="180" y="122" width="478" height="122" rx="14" fill="#0b1220" stroke="#2474C7" stroke-opacity="0.45"/>
+  <text x="204" y="156" fill="#60a5fa" font-family="monospace" font-size="14">DEG · MEM(42.5) · PWA OFFLINE</text>
+  <text x="634" y="188" text-anchor="end" fill="#94a3b8" font-family="monospace" font-size="20">sin(30°) + log10(100) × √64</text>
+  <text x="634" y="226" text-anchor="end" fill="#F8FAFC" font-family="monospace" font-size="36" font-weight="700">= 16.5000</text>
+
+  <!-- Memory Row -->
+  <g transform="translate(180, 266)" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle">
+    <rect x="0" y="0" width="84" height="44" rx="10" fill="#1e2d48"/><text x="42" y="27" fill="#94a3b8">MC</text>
+    <rect x="98" y="0" width="84" height="44" rx="10" fill="#1e2d48"/><text x="140" y="27" fill="#94a3b8">MR</text>
+    <rect x="196" y="0" width="84" height="44" rx="10" fill="#1e2d48"/><text x="238" y="27" fill="#94a3b8">MS</text>
+    <rect x="294" y="0" width="84" height="44" rx="10" fill="#1e2d48"/><text x="336" y="27" fill="#94a3b8">M+</text>
+    <rect x="392" y="0" width="86" height="44" rx="10" fill="#F59E0B" fill-opacity="0.18" stroke="#F59E0B" stroke-opacity="0.4"/><text x="435" y="27" fill="#F59E0B">AC</text>
+  </g>
+
+  <!-- Keypad Grid -->
+  <g transform="translate(180, 328)" font-family="monospace" font-size="16" font-weight="700" text-anchor="middle">
+    <!-- Row 1 -->
+    <rect x="0" y="0" width="84" height="54" rx="10" fill="#172338"/><text x="42" y="33" fill="#60a5fa">sin</text>
+    <rect x="98" y="0" width="84" height="54" rx="10" fill="#172338"/><text x="140" y="33" fill="#60a5fa">cos</text>
+    <rect x="196" y="0" width="84" height="54" rx="10" fill="#172338"/><text x="238" y="33" fill="#60a5fa">tan</text>
+    <rect x="294" y="0" width="84" height="54" rx="10" fill="#172338"/><text x="336" y="33" fill="#60a5fa">log</text>
+    <rect x="392" y="0" width="86" height="54" rx="10" fill="#2474C7" fill-opacity="0.24"/><text x="435" y="33" fill="#60a5fa">÷</text>
+    <!-- Row 2 -->
+    <rect x="0" y="68" width="84" height="54" rx="10" fill="#1e293b"/><text x="42" y="101" fill="#F8FAFC">7</text>
+    <rect x="98" y="68" width="84" height="54" rx="10" fill="#1e293b"/><text x="140" y="101" fill="#F8FAFC">8</text>
+    <rect x="196" y="68" width="84" height="54" rx="10" fill="#1e293b"/><text x="238" y="101" fill="#F8FAFC">9</text>
+    <rect x="294" y="68" width="84" height="54" rx="10" fill="#172338"/><text x="336" y="101" fill="#60a5fa">xʸ</text>
+    <rect x="392" y="68" width="86" height="54" rx="10" fill="#2474C7" fill-opacity="0.24"/><text x="435" y="101" fill="#60a5fa">×</text>
+    <!-- Row 3 -->
+    <rect x="0" y="136" width="84" height="54" rx="10" fill="#1e293b"/><text x="42" y="169" fill="#F8FAFC">4</text>
+    <rect x="98" y="136" width="84" height="54" rx="10" fill="#1e293b"/><text x="140" y="169" fill="#F8FAFC">5</text>
+    <rect x="196" y="136" width="84" height="54" rx="10" fill="#1e293b"/><text x="238" y="169" fill="#F8FAFC">6</text>
+    <rect x="294" y="136" width="84" height="54" rx="10" fill="#172338"/><text x="336" y="169" fill="#60a5fa">√x</text>
+    <rect x="392" y="136" width="86" height="54" rx="10" fill="#2474C7" fill-opacity="0.24"/><text x="435" y="169" fill="#60a5fa">−</text>
+    <!-- Row 4 -->
+    <rect x="0" y="204" width="84" height="54" rx="10" fill="#1e293b"/><text x="42" y="237" fill="#F8FAFC">1</text>
+    <rect x="98" y="204" width="84" height="54" rx="10" fill="#1e293b"/><text x="140" y="237" fill="#F8FAFC">2</text>
+    <rect x="196" y="204" width="84" height="54" rx="10" fill="#1e293b"/><text x="238" y="237" fill="#F8FAFC">3</text>
+    <rect x="294" y="204" width="84" height="54" rx="10" fill="#172338"/><text x="336" y="237" fill="#60a5fa">n!</text>
+    <rect x="392" y="204" width="86" height="54" rx="10" fill="#2474C7"/><text x="435" y="237" fill="#ffffff">=</text>
+  </g>
+
+  <!-- Right Calculation History & PWA Panel -->
+  <rect x="716" y="96" width="332" height="508" rx="18" fill="#101827" stroke="#2B3B52"/>
+  <text x="744" y="140" fill="#F8FAFC" font-family="Arial,sans-serif" font-size="18" font-weight="700">History &amp; Shortcuts</text>
+  <line x1="744" y1="162" x2="1020" y2="162" stroke="#2B3B52"/>
+  <text x="744" y="206" fill="#94a3b8" font-family="monospace" font-size="13">π × 4²</text>
+  <text x="744" y="232" fill="#60a5fa" font-family="monospace" font-size="18" font-weight="700">= 50.2655</text>
+  <rect x="744" y="256" width="276" height="1" fill="#1e293b"/>
+  <text x="744" y="294" fill="#94a3b8" font-family="monospace" font-size="13">ln(e³) + cos(0°)</text>
+  <text x="744" y="320" fill="#60a5fa" font-family="monospace" font-size="18" font-weight="700">= 4.0000</text>
+  <rect x="744" y="344" width="276" height="1" fill="#1e293b"/>
+  <text x="744" y="382" fill="#94a3b8" font-family="monospace" font-size="13">6! ÷ 12</text>
+  <text x="744" y="408" fill="#60a5fa" font-family="monospace" font-size="18" font-weight="700">= 60</text>
+  <rect x="744" y="458" width="276" height="116" rx="14" fill="#172338" stroke="#2474C7" stroke-opacity="0.35"/>
+  <text x="768" y="494" fill="#F59E0B" font-family="Arial,sans-serif" font-size="13" font-weight="700">INSTALLABLE PWA</text>
+  <text x="768" y="524" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="13">Offline Service Worker</text>
+  <text x="768" y="548" fill="#cbd5e1" font-family="Arial,sans-serif" font-size="13">Keyboard + Dark/Light Mode</text>
+</svg>
